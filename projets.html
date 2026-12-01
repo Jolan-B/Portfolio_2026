@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets | Jolan Bertin, développeur en BUT Informatique</title>
+<meta name="description" content="Dix projets de Jolan Bertin : stage PHP/MySQL, applications Vue 3 et Swift, jeux Unity et Java, sites Flask.">
+<meta name="keywords" content="Jolan Bertin, portfolio, alternance, master informatique, développeur, BUT Informatique, Belfort, Java, PHP, Vue.js, Swift, MySQL">
+<meta name="theme-color" content="#1d5644">
+<meta property="og:title" content="Jolan Bertin | Portfolio">
+<meta property="og:description" content="Dix projets de Jolan Bertin : stage PHP/MySQL, applications Vue 3 et Swift, jeux Unity et Java, sites Flask.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d5644'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%23fff'%3EJB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+<div class="wrap nav">
+<a class="brand" href="index.html">Jolan Bertin</a>
+<nav aria-label="Navigation principale"><ul><li><a href="index.html">À propos</a></li><li><a href="projets.html" aria-current="page">Projets</a></li><li><a href="competences.html">Compétences</a></li><li><a href="contact.html">Contact</a></li><li><button type="button" class="cv-btn" data-open-cv>CV</button></li></ul></nav>
+</div>
+</header>
+<main id="contenu">
+<section class="page-head">
+<div class="wrap">
+<h1>Projets</h1>
+<p class="summary">Dix projets réalisés depuis 2023, du plus récent au plus ancien : un stage en entreprise, des applications web et mobiles, des jeux et un traitement de son. Chaque projet indique son contexte, le nombre de personnes, son objectif et les technologies utilisées.</p>
+</div>
+</section>
+<section class="block">
+<div class="wrap">
+<div class="filters" role="group" aria-label="Filtrer les projets">
+<button type="button" data-filter="all" aria-pressed="true">Tous</button>
+<button type="button" data-filter="stage" aria-pressed="false">Stage</button>
+<button type="button" data-filter="web" aria-pressed="false">Sites web</button>
+<button type="button" data-filter="app" aria-pressed="false">Applications</button>
+<button type="button" data-filter="jeu" aria-pressed="false">Jeux</button>
+</div>
+<p id="filter-count" class="note" aria-live="polite" style="margin-bottom:1.5rem">10 projets affichés</p>
+<div class="thread">
+<article class="projet has-img" data-cat="web stage stage">
+<h2>Application web de gestion de comptes d’assurance</h2>
+<p class="equipe">Individuel</p>
+<p class="cadre"><strong>Avril – juin 2026</strong>, stage de 9 semaines chez MyWork, à Aurillac (15)</p>
+<div class="shots"><figure><img src="img/stage-assurances.webp" alt="Page Assurances de l’application : filtres, liste des liens et logos des assurances" loading="lazy" width="900"><figcaption>La page principale : filtres, favoris et accès en un clic</figcaption></figure><figure><img src="img/stage-connexion.webp" alt="Page de connexion de l’application" loading="lazy" width="900"><figcaption>La page de connexion</figcaption></figure><figure><img src="img/stage-mcd.webp" alt="Modèle conceptuel de données de l’application" loading="lazy" width="900"><figcaption>Le modèle de données, conçu avec Looping</figcaption></figure></div>
+<p class="bref">Un site réservé aux salariés d’un cabinet de courtage pour retrouver, en un seul endroit, les accès à plus de 60 compagnies d’assurance, au lieu d’un fichier Excel. Un clic sur une assurance ouvre sa page de connexion, identifiants déjà saisis.</p>
+<dl>
+<dt>Objectif</dt><dd>Recenser, filtrer, ajouter, modifier et supprimer les comptes, puis déployer le site avec WordPress. Réalisé à 95 % à la fin du stage.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>PHP</li><li>MySQL</li><li>WordPress</li><li>Architecture MVC</li><li>Looping (modèle de données)</li><li>Local by Flywheel</li><li>GitHub</li></ul></dd>
+<dt>Détails et défis</dt><dd>Je me suis formé seul à PHP, que je ne connaissais pas, et aux bases de WordPress. Les mots de passe des assurances sont chiffrés et ceux des utilisateurs hachés ; les requêtes préparées et l’échappement du HTML protègent des injections SQL et des failles XSS. Deux rôles (utilisateur et administrateur), réinitialisation du mot de passe par e-mail, favoris, export CSV, messages d’erreur personnalisés, site responsive et tutoriel de prise en main. Piste d’amélioration : mettre le site en ligne plus tôt pour recueillir les retours des utilisateurs.</dd>
+</dl>
+<p class="liens"><a href="assets/Tuto-Site-Assurances.pdf">Consulter le tutoriel d’utilisation (PDF)</a></p></article>
+<article class="projet has-img" data-cat="web">
+<h2>Mintonette Cup</h2>
+<p class="equipe">Groupe de 5 personnes</p>
+<p class="cadre"><strong>Septembre 2025 – avril 2026</strong>, projet universitaire</p>
+<div class="shots"><figure><img src="img/mintonette.webp" alt="Logo de la Mintonette Cup : un ballon de volley-ball entouré d’ailes et de trois étoiles" loading="lazy" width="900"><figcaption>Le logo du tournoi</figcaption></figure></div>
+<p class="bref">Le site d’un tournoi de volley-ball fictif : on consulte les matchs et les prestations, on réserve des places ou un stand.</p>
+<dl>
+<dt>Objectif</dt><dd>Gérer quatre profils d’utilisateurs avec des droits différents : lecteur, visiteur, prestataire et administrateur.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Vue 3</li><li>JavaScript</li><li>JSON</li><li>MySQL</li></ul></dd>
+<dt>Détails et défis</dt><dd>Une première version utilisait une base de données JSON, avant le passage à une base MySQL externe. Le projet a duré toute l’année : partage des tâches et entraide au sein de l’équipe.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="app">
+<h2>Au fil des projets</h2>
+<p class="equipe">Individuel</p>
+<p class="cadre"><strong>Février – avril 2026</strong>, projet universitaire</p>
+<div class="shots"><figure><img src="img/aufil.webp" alt="Icône de l’application Au fil des projets" loading="lazy" width="900"><figcaption>Icône de l’application</figcaption></figure></div>
+<p class="bref">Une application iPhone pour suivre ses projets de crochet et de tricot : on y range ses ouvrages, on compte ses rangs et on visualise son activité.</p>
+<dl>
+<dt>Objectif</dt><dd>Réaliser une application de suivi complète à quatre onglets : projets, données, compteurs et profil.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Swift</li><li>SwiftUI</li><li>Swift Charts</li><li>iOS</li></ul></dd>
+<dt>Détails et défis</dt><dd>Chaque projet est classé par type de vêtement, matière de laine et taille. L’onglet Données affiche l’objectif, les projets terminés ou en cours et trois graphiques (matières, types de projet, projets par mois). Les compteurs notent rangs et mailles. Tout est enregistré sur l’appareil, au format JSON, et retrouvé à chaque lancement. Le code sépare modèles, vues et vues-modèles.</dd>
+</dl>
+</article>
+<article class="projet" data-cat="jeu">
+<h2>Capture Flag</h2>
+<p class="equipe">Groupe de 4 personnes</p>
+<p class="cadre"><strong>Octobre – décembre 2025</strong>, projet universitaire</p>
+
+<p class="bref">Un jeu de tir à la première personne : le joueur affronte des vagues d’ennemis à l’épée ou à l’arc.</p>
+<dl>
+<dt>Objectif</dt><dd>Créer un jeu avec une condition de victoire et une condition de défaite.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Unity</li><li>GitHub</li></ul></dd>
+<dt>Détails et défis</dt><dd>Le sujet était très libre. Nos envies étaient variées, mais nous nous sommes accordés sur une direction commune.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="jeu">
+<h2>Quixo</h2>
+<p class="equipe">Groupe de 5 personnes</p>
+<p class="cadre"><strong>Avril – juin 2025</strong>, projet universitaire</p>
+<div class="shots"><figure><img src="img/quixo-jeu.webp" alt="Plateau de Quixo en cours de partie, avec des cubes marqués X et O" loading="lazy" width="900"><figcaption>Une partie en cours</figcaption></figure><figure><img src="img/quixo.webp" alt="Menu du jeu Quixo : joueur contre joueur, contre un bot facile ou difficile" loading="lazy" width="900"><figcaption>Le menu des modes de jeu</figcaption></figure></div>
+<p class="bref">Le jeu de plateau Quixo en version numérique : deux joueurs, ou un joueur contre un ordinateur.</p>
+<dl>
+<dt>Objectif</dt><dd>Aligner cinq cubes de sa marque sur un plateau de 5 × 5, en poussant les cubes de la périphérie.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Java</li><li>Architecture MVC</li><li>JUnit</li><li>GitHub</li></ul></dd>
+<dt>Détails et défis</dt><dd>La bibliothèque graphique, écrite par un enseignant et non documentée, a nécessité de lire son code pour l’utiliser. Des tests JUnit vérifient les règles du jeu.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="web">
+<h2>Abreuvetoa</h2>
+<p class="equipe">Groupe de 4 personnes</p>
+<p class="cadre"><strong>Février – avril 2025</strong>, projet universitaire</p>
+<div class="shots"><figure><img src="img/abreuvetoa.webp" alt="Page d’accueil du site marchand Abreuvetoa avec panier et filtres" loading="lazy" width="900"><figcaption>Capture d’écran</figcaption></figure></div>
+<p class="bref">Un site marchand de boissons : on parcourt le catalogue, on remplit son panier et on commande.</p>
+<dl>
+<dt>Objectif</dt><dd>Gérer les articles, les comptes utilisateurs, l’authentification et les droits associés.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Flask</li><li>Python</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>GitHub</li></ul></dd>
+<dt>Détails et défis</dt><dd>Base de données relationnelle plus complexe que dans mes projets précédents. Le travail de groupe a demandé de répartir les tâches et de résoudre les conflits avec GitHub.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="web">
+<h2>Voiture</h2>
+<p class="equipe">Individuel</p>
+<p class="cadre"><strong>Janvier – février 2025</strong>, projet universitaire</p>
+<div class="shots"><figure><img src="img/voiture.webp" alt="Catalogue de voitures avec filtres par catégorie" loading="lazy" width="900"><figcaption>Capture d’écran</figcaption></figure></div>
+<p class="bref">Un catalogue simplifié de voitures classées par catégorie.</p>
+<dl>
+<dt>Objectif</dt><dd>Relier une base de données à une interface web avec les fonctions de recherche, d’ajout, de consultation et de suppression.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Flask</li><li>Python</li><li>MySQL</li><li>HTML</li><li>CSS</li></ul></dd>
+<dt>Détails et défis</dt><dd>Deux tables, Voiture et Catégorie. Des cookies conservent l’état des pages, par exemple le filtre choisi.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="app">
+<h2>Povocodeur</h2>
+<p class="equipe">Binôme</p>
+<p class="cadre"><strong>Décembre 2024 – janvier 2025</strong>, projet universitaire</p>
+<div class="shots"><figure><img src="img/povocoder.webp" alt="Extrait du code Java du vocodeur" loading="lazy" width="900"><figcaption>Capture d’écran</figcaption></figure></div>
+<p class="bref">Un programme qui rend une voix enregistrée plus aiguë ou plus grave sans changer sa durée.</p>
+<dl>
+<dt>Objectif</dt><dd>Modifier la hauteur d’un son tout en conservant sa durée d’origine.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Java</li><li>StdAudio</li><li>GitHub</li></ul></dd>
+<dt>Détails et défis</dt><dd>Première expérience de traitement d’une entrée sonore : gestion et manipulation des échantillons audio.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="web">
+<h2>Encyclopédie du crochet</h2>
+<p class="equipe">Individuel</p>
+<p class="cadre"><strong>Octobre – décembre 2024</strong>, projet personnel</p>
+<div class="shots"><figure><img src="img/crochet.webp" alt="Page du site sur le point d’écrevisse avec une vidéo tutoriel" loading="lazy" width="900"><figcaption>Capture d’écran</figcaption></figure></div>
+<p class="bref">Un site qui présente les origines du crochet et des tutoriels pour différents points.</p>
+<dl>
+<dt>Objectif</dt><dd>Informer et former, avec une navigation simple entre les pages.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></dd>
+<dt>Détails et défis</dt><dd>Mon premier projet web. Le site est responsive : plusieurs versions s’adaptent à l’appareil, et quelques fonctions JavaScript rendent la lecture plus agréable.</dd>
+</dl>
+</article>
+<article class="projet has-img" data-cat="jeu">
+<h2>Tours de Hanoï</h2>
+<p class="equipe">Individuel</p>
+<p class="cadre"><strong>Octobre – décembre 2023</strong>, projet universitaire (Licence 1)</p>
+<div class="shots"><figure><img src="img/hanoi.webp" alt="Jeu des tours de Hanoï avec quatre disques colorés" loading="lazy" width="900"><figcaption>Capture d’écran</figcaption></figure></div>
+<p class="bref">Le jeu des tours de Hanoï : déplacer une pile de disques d’une colonne à l’autre, un disque à la fois, sans poser un grand disque sur un petit.</p>
+<dl>
+<dt>Objectif</dt><dd>Simuler le jeu avec le nombre de disques choisi par le joueur. En cas d’abandon, le programme montre la solution la plus efficace.</dd>
+<dt>Technologies</dt><dd><ul class="tags"><li>Python</li><li>turtle</li></ul></dd>
+<dt>Détails et défis</dt><dd>Mon premier projet de programmation : variables, fonctions, bibliothèques, et définition des besoins avant de les coder.</dd>
+</dl>
+</article>
+</div>
+<p class="note" style="margin-top:2rem">Le code de mes projets est disponible sur <a href="https://github.com/Jolan-B">mon profil GitHub</a>.</p>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>© 2026 Jolan Bertin. Portfolio codé en HTML, CSS et JavaScript.</p>
+<p><a href="https://github.com/Jolan-B">GitHub</a> &nbsp; <a href="mailto:jolan.bertin2002@gmail.com">jolan.bertin2002@gmail.com</a></p>
+</div>
+</footer>
+<dialog id="cv-dialog" aria-label="Mon CV">
+<div class="cv-bar">
+<h2>Mon CV</h2>
+<a class="btn" href="assets/CV-Jolan-BERTIN.pdf" download>Télécharger en PDF</a>
+<button type="button" class="btn ghost" data-close-cv>Fermer</button>
+</div>
+<object type="application/pdf" data-src="assets/CV-Jolan-BERTIN.pdf#view=FitH"><p>L’aperçu n’est pas disponible sur cet appareil. <a href="assets/CV-Jolan-BERTIN.pdf" download>Télécharger le CV en PDF</a>.</p></object>
+</dialog>
+</body>
+</html>

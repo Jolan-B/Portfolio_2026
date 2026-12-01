@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos | Jolan Bertin, développeur en BUT Informatique</title>
+<meta name="description" content="Jolan Bertin, étudiant en 3e année de BUT Informatique à Belfort, recherche une alternance pour son Master. Projets, compétences et CV.">
+<meta name="keywords" content="Jolan Bertin, portfolio, alternance, master informatique, développeur, BUT Informatique, Belfort, Java, PHP, Vue.js, Swift, MySQL">
+<meta name="theme-color" content="#1d5644">
+<meta property="og:title" content="Jolan Bertin | Portfolio">
+<meta property="og:description" content="Jolan Bertin, étudiant en 3e année de BUT Informatique à Belfort, recherche une alternance pour son Master. Projets, compétences et CV.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d5644'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%23fff'%3EJB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+<div class="wrap nav">
+<a class="brand" href="index.html">Jolan Bertin</a>
+<nav aria-label="Navigation principale"><ul><li><a href="index.html" aria-current="page">À propos</a></li><li><a href="projets.html">Projets</a></li><li><a href="competences.html">Compétences</a></li><li><a href="contact.html">Contact</a></li><li><button type="button" class="cv-btn" data-open-cv>CV</button></li></ul></nav>
+</div>
+</header>
+<main id="contenu">
+<section class="hero">
+<div class="wrap">
+<h1>Jolan Bertin</h1>
+<p class="role">Étudiant en 3<sup>e</sup> année de BUT Informatique, en recherche d’une alternance pour mon Master</p>
+<p class="summary">Actuellement alternant en 3<sup>e</sup> année de BUT Informatique à Belfort (parcours réalisation d’applications : conception, développement, validation), je recherche une alternance pour poursuivre mes études en Master. Je conçois des sites web, des applications mobiles et des jeux, seul ou en équipe, du besoin jusqu’à la mise en ligne.</p>
+<div class="actions">
+<a class="btn" href="projets.html">Voir mes projets</a>
+<button type="button" class="btn ghost" data-open-cv>Consulter mon CV</button>
+<a class="btn ghost" href="contact.html">Me contacter</a>
+</div>
+</div>
+</section>
+<section class="block">
+<div class="wrap">
+<h2>Mon parcours</h2>
+<p>Je me suis réorienté vers l’informatique après un BTS Aquaculture et une classe préparatoire en biologie. Depuis, j’ai réalisé dix projets, dont un stage de 9 semaines où j’ai développé seul une application web pour une entreprise de courtage en assurance.</p>
+<ul class="formation">
+<li><span class="date">2024 – 2027</span><div><strong>BUT Informatique</strong><span>IUT Nord Franche-Comté, Belfort (90)</span></div></li>
+<li><span class="date">2023 – 2024</span><div><strong>Licence 1 Informatique, Mathématiques et Applications</strong><span>Université Grenoble Alpes, Saint-Martin-d’Hères (38)</span></div></li>
+<li><span class="date">2022 – 2023</span><div><strong>CPGE ATS Biologie</strong><span>Lycée Frédéric Bazille, Montpellier (34)</span></div></li>
+<li><span class="date">2022</span><div><strong>BTS Agricole option Aquaculture</strong><span>Lycée Bréhoulou, Fouesnant (29)</span></div></li>
+</ul>
+</div>
+</section>
+
+<section class="block" id="veille">
+<div class="wrap">
+<h2>Ma veille informatique</h2>
+<p>Je me tiens informé de l’évolution des technologies que j’utilise dans mes projets, afin de choisir des outils adaptés et à jour.</p>
+<!-- À PERSONNALISER : ajoutez vos sources réelles (sites, newsletters, chaînes, comptes suivis) -->
+<ul class="cards">
+<li class="card"><h3>Développement web</h3><p>Vue 3, PHP, Flask : nouveautés des frameworks et bonnes pratiques.</p></li>
+<li class="card"><h3>Applications mobiles</h3><p>Swift pour iOS et Kotlin pour Android.</p></li>
+<li class="card"><h3>Outils et méthodes</h3><p>Git et GitHub, tests unitaires, architecture MVC.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>Mon CV</h2>
+<p>Mon CV résume mon parcours, mes compétences et mes projets. Il est aussi disponible dans le menu, à tout moment.</p>
+<div class="actions">
+<button type="button" class="btn" data-open-cv>Consulter mon CV</button>
+<a class="btn ghost" href="assets/CV-Jolan-BERTIN.pdf" download>Télécharger en PDF</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>© 2026 Jolan Bertin. Portfolio codé en HTML, CSS et JavaScript.</p>
+<p><a href="https://github.com/Jolan-B">GitHub</a> &nbsp; <a href="mailto:jolan.bertin2002@gmail.com">jolan.bertin2002@gmail.com</a></p>
+</div>
+</footer>
+<dialog id="cv-dialog" aria-label="Mon CV">
+<div class="cv-bar">
+<h2>Mon CV</h2>
+<a class="btn" href="assets/CV-Jolan-BERTIN.pdf" download>Télécharger en PDF</a>
+<button type="button" class="btn ghost" data-close-cv>Fermer</button>
+</div>
+<object type="application/pdf" data-src="assets/CV-Jolan-BERTIN.pdf#view=FitH"><p>L’aperçu n’est pas disponible sur cet appareil. <a href="assets/CV-Jolan-BERTIN.pdf" download>Télécharger le CV en PDF</a>.</p></object>
+</dialog>
+</body>
+</html>
